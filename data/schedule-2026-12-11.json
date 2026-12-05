@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-11",
+  "schedule": [
+    {
+      "title": "Ett hus i Portugal",
+      "time": "15:00",
+      "cinema": "Bio Roy",
+      "duration": 114,
+      "ageLimit": "Ej granskad",
+      "soldOut": false,
+      "ticketUrl": "https://secure.tickster.com/1a0ngz8ec0eh72l",
+      "url": "https://www.bioroy.se/program/ett-hus-i-portugal"
+    },
+    {
+      "title": "Färskt vatten till blommorna",
+      "time": "17:45",
+      "cinema": "Bio Roy",
+      "duration": 132,
+      "ageLimit": "Ej granskad",
+      "soldOut": false,
+      "ticketUrl": "https://secure.tickster.com/9n8awryabx9lxx7",
+      "url": "https://www.bioroy.se/program/farskt-vatten-till-blommorna"
+    },
+    {
+      "title": "Vindens sång",
+      "time": "18:15",
+      "cinema": "Hagabion",
+      "duration": 118,
+      "ageLimit": null,
+      "salon": "Salong 1",
+      "note": "Premiär",
+      "spokenLang": "finska",
+      "subtitleLang": "svenska",
+      "url": "https://hagabion.se/filmer/vindens-sang/"
+    },
+    {
+      "time": "18:20",
+      "title": "I Play Rocky",
+      "cinema": "Filmstaden",
+      "screen": "Biopalatset",
+      "salon": "Salong 2",
+      "duration": 128,
+      "ageLimit": "7+",
+      "genre": "Drama",
+      "is3d": false,
+      "isImax": false,
+      "seatsTotal": 96,
+      "seatsAvailable": 68,
+      "soldOut": false,
+      "spokenLang": "eng",
+      "subtitleLang": "sve",
+      "url": "https://www.filmstaden.se/bokning/kop/3da7afcb-3683-458c-bda4-88bde3cafa7e/"
+    },
+    {
+      "time": "18:45",
+      "title": "Sagan om Ringen: Härskarringen – Extended Version - Klassiker",
+      "cinema": "Filmstaden",
+      "screen": "Bergakungen",
+      "salon": "Salong 9",
+      "duration": 218,
+      "ageLimit": "11+",
+      "genre": "Fantasy",
+      "is3d": false,
+      "isImax": false,
+      "seatsTotal": 198,
+      "seatsAvailable": 165,
+      "soldOut": false,
+      "spokenLang": "eng",
+      "subtitleLang": "sve",
+      "url": "https://www.filmstaden.se/bokning/kop/ae2c74b4-41e3-4e09-b55d-5c3e47b47525/"
+    },
+    {
+      "title": "Färskt vatten till blommorna",
+      "time": "20:30",
+      "cinema": "Bio Roy",
+      "duration": 132,
+      "ageLimit": "Ej granskad",
+      "soldOut": false,
+      "ticketUrl": "https://secure.tickster.com/h754j454hfc4rtx",
+      "url": "https://www.bioroy.se/program/farskt-vatten-till-blommorna"
+    }
+  ],
+  "cinemaStatus": {
+    "Bio Roy": {
+      "status": "ok",
+      "count": 3,
+      "expectedCount": null
+    },
+    "Capitol": {
+      "status": "ok",
+      "count": 0,
+      "expectedCount": null
+    },
+    "Hagabion": {
+      "status": "ok",
+      "count": 1,
+      "expectedCount": null
+    },
+    "Aftonstjärnan": {
+      "status": "ok",
+      "count": 0,
+      "expectedCount": null
+    },
+    "Angered": {
+      "status": "ok",
+      "count": 0,
+      "expectedCount": null
+    },
+    "Frölunda": {
+      "status": "ok",
+      "count": 0,
+      "expectedCount": null
+    },
+    "Filmstaden": {
+      "status": "ok",
+      "count": 2,
+      "expectedCount": 2
+    }
+  }
+}
